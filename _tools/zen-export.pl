@@ -11,7 +11,8 @@ use File::Basename qw(dirname);
 my ($SITE, $OUTROOT, $CACHE, $JSTPL) = @ARGV;
 die "usage" unless $SITE && $OUTROOT && $CACHE && $JSTPL;
 my @ALL_SITES = qw(zenearthpro zenwaterpro zenfirepro zenskypro zenwindpro zenlifepro
-                   zenetherpro zengardenweddingpro zenofficepro zenmacramepro);
+                   zenetherpro zengardenweddingpro zenofficepro zenmacramepro
+                   zencoffeepro zenbeachhotelpro);
 my %ALL = map { $_ => 1 } @ALL_SITES;
 
 my $BASE = "https://zentemplates.com/themepreview/$SITE/";

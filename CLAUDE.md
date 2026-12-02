@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Static demo sites for 10 ZenTemplates WordPress themes (zenearthpro, zenwaterpro, zenfirepro, zenskypro, zenwindpro, zenlifepro, zenetherpro, zengardenweddingpro, zenofficepro, zenmacramepro), deployed to Cloudflare Workers via Wrangler. Each theme's demo is a self-contained directory of pre-rendered static HTML exported from the original WordPress demo, with no references to the original host. Local JS replaces WooCommerce AJAX, cart/checkout, search and form handling.
+Static demo sites for 12 ZenTemplates WordPress themes (zenearthpro, zenwaterpro, zenfirepro, zenskypro, zenwindpro, zenlifepro, zenetherpro, zengardenweddingpro, zenofficepro, zenmacramepro, zencoffeepro, zenbeachhotelpro), deployed to Cloudflare Workers via Wrangler. Each theme's demo is a self-contained directory of pre-rendered static HTML exported from the original WordPress demo, with no references to the original host. Local JS replaces WooCommerce AJAX, cart/checkout, search and form handling.
 
 ## Architecture
 
